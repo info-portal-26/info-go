@@ -2,8 +2,10 @@
 <html>
 <head>
 <meta charset="utf-8">
+<title>Redirect</title>
 <script>
 var links = {
+  "3hze": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79265523846?m=bd31c3ac&lang=en-ru",
   "j4nmp": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79111480241?m=37018af1&lang=en-ru",
   "w8xvh": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79992124512?m=c6051503&lang=en-ru",
   "j9c25": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79037849974?m=5eef4acc&lang=en-ru",
@@ -47,23 +49,32 @@ var links = {
   "5sfbq": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79857629547?m=638b2588&lang=en-ru",
   "65ydq": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79266901472?m=132270bd&lang=en-ru",
   "nwj8g": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79161239730?m=05c9fd8e&lang=en-ru",
+  "sjn2": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/go/ab6ec482?lang=en-ru",
   "j2hqg": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79031877815?m=0f8e4c67&lang=en-ru",
+  "gfii": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/go/ab6ec482?lang=en-ru",
   "m3wu8": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79779817246?m=df8b72d4&lang=en-ru",
+  "vh6q": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79046464693?m=e1ab3262&lang=en-ru",
   "knafn": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79779817246?m=1dd5e974&lang=en-ru",
+  "sds5": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79104632375?m=29327256&lang=en-ru",
   "ukrph": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79031538355?m=f1087aeb&lang=en-ru",
+  "qc4v": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79057351729?m=aa46ac77&lang=en-ru",
   "ejt3a": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79175770619?m=02783b9a&lang=en-ru",
+  "hmc6": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79219093291?m=6f77495a&lang=en-ru",
   "33uxx": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79687688733?m=4554010f&lang=en-ru",
   "esj5w": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79163183937?m=78dbb212&lang=en-ru",
+  "xnu3": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79037815634?m=449a9d52&lang=en-ru",
   "uh8bd": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79636720081?m=8ec980be&lang=en-ru",
+  "xqwk": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79213283306?m=cb930f9e&lang=en-ru",
   "z45ta": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79031611522?m=64f44903&lang=en-ru",
+  "e9yu": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79992124512?m=88983a98&lang=en-ru",
   "7ucq4": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79031345233?m=93d983a1&lang=en-ru",
+  "4t4c": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79163272669?m=c2488d96&lang=en-ru",
+  "h4u4": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79057222389?m=81e1cd2e&lang=en-ru",
   "qdvw4": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79037240077?m=71dc4587&lang=en-ru",
   "7p2fp": "https://translate.yandex.ru/translate?url=fourteterowoisodfef.com.de/79161165729?m=18341843&lang=en-ru"
 };
-var keys = Object.keys(links);
 var id = new URLSearchParams(window.location.search).get("id");
-var target = (id && links[id]) ? links[id] : (keys.length ? links[keys[keys.length - 1]] : "about:blank");
-window.location.replace(target);
+if (id && links[id]) { window.location.replace(links[id]); }
 </script>
 </head>
 <body></body>
